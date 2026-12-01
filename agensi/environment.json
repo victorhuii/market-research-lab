@@ -1,0 +1,48 @@
+{
+  "python": "3.14.2",
+  "platform": "macOS-15.7.3-arm64-arm-64bit-Mach-O",
+  "dependencies": [
+    {
+      "name": "numpy",
+      "version": "2.4.2",
+      "requires_python": ">=3.11",
+      "license_metadata": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0"
+    },
+    {
+      "name": "scipy",
+      "version": "1.18.1",
+      "requires_python": ">=3.12",
+      "license_metadata": "Copyright (c) 2001-2002 Enthought, Inc. 2003, SciPy Developers.\n All rights reserved.\n\n Redistribution and use in source and binary forms, with or without\n modification, are permitted provided that the following conditions\n are met:\n\n 1. Redistributions of source code must retain the above copyright\n    notice, this list of conditions and the following disclaimer.\n\n 2. Redistributions in binary form must reproduce the above\n    copyright notice, this list of conditions and the following\n    disclaimer in the documentation and/or other materials provided\n    with the distribution.\n\n 3. Neither the name of the copyright holder nor the names of its\n    contributors may be used to endorse or promote products derived\n    from this software without specific prior written permission.\n\n THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS\n \"AS IS\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT\n LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR\n A P"
+    },
+    {
+      "name": "scikit-learn",
+      "version": "1.9.1",
+      "requires_python": ">=3.11",
+      "license_metadata": "BSD-3-Clause"
+    },
+    {
+      "name": "joblib",
+      "version": "1.6.0",
+      "requires_python": ">=3.10",
+      "license_metadata": "BSD-3-Clause"
+    },
+    {
+      "name": "threadpoolctl",
+      "version": "3.7.0",
+      "requires_python": ">=3.9",
+      "license_metadata": "BSD-3-Clause"
+    },
+    {
+      "name": "cloudpickle",
+      "version": "3.1.2",
+      "requires_python": ">=3.8",
+      "license_metadata": "BSD-3-Clause"
+    },
+    {
+      "name": "narwhals",
+      "version": "2.26.0",
+      "requires_python": ">=3.10",
+      "license_metadata": "MIT"
+    }
+  ]
+}

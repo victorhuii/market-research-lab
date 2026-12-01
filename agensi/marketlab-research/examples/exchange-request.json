@@ -1,0 +1,23 @@
+{
+  "commands": [
+    {
+      "type": "order",
+      "request_id": "r1",
+      "order_id": "s1",
+      "participant": "maker",
+      "side": "sell",
+      "price": 100,
+      "quantity": 3
+    },
+    {
+      "type": "order",
+      "request_id": "r2",
+      "order_id": "b1",
+      "participant": "taker",
+      "side": "buy",
+      "price": 101,
+      "quantity": 2,
+      "tif": "IOC"
+    }
+  ]
+}

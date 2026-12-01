@@ -1,0 +1,10 @@
+{
+  "source_commit": "3724e8e551f8141ad442b1b5c3225ed70896d878",
+  "source_files": {
+    "marketlab/data.py": "b5b383cf1100328f26007f84e8ad5806e1f797f66ff417bc2c3d64e9a68e9c18",
+    "marketlab/engine.py": "7713992e6ea4b862cb39e8cac018c7e8e9a2e78e51ce69eda15b26fc1a9cda0c",
+    "marketlab/flow.py": "cca7855496446a2196bdbe437bf760f4c3b4a0d8f8ca1425ff949f922c5a5fc2",
+    "marketlab/research.py": "40bd221dc8b4bf1ce1e752fcd0499be4d7850f609cbbb4f2b4d9157781c37cb1"
+  },
+  "method": "Named functions/classes/constants copied verbatim; explicit wrappers add bounds. Research requires explicit prepared rows; report replay replaces only NumPy mean with arithmetic mean. Original app files unchanged."
+}

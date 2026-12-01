@@ -1,0 +1,105 @@
+{
+  "command_sha256": "93ffab9b667ae3ab0174bcfa82cfa72d8d2b8b3e8e671bdfdf2c300bc06dcdb9",
+  "commands": [
+    {
+      "order_id": "s1",
+      "participant": "maker",
+      "price": 100,
+      "quantity": 3,
+      "request_id": "r1",
+      "side": "sell",
+      "type": "order"
+    },
+    {
+      "order_id": "b1",
+      "participant": "taker",
+      "price": 101,
+      "quantity": 2,
+      "request_id": "r2",
+      "side": "buy",
+      "tif": "IOC",
+      "type": "order"
+    }
+  ],
+  "conservation": {
+    "cash_ticks": 0,
+    "inventory_units": 0
+  },
+  "limitations": [
+    "In-memory systems simulation, not a live exchange.",
+    "No capital or margin checks, fees, self-trade prevention, broker access or trade recommendations.",
+    "Snapshot round-trip checks serialization only; no durable journal or crash-recovery guarantee."
+  ],
+  "responses": [
+    {
+      "cancelled": 0,
+      "order_id": "s1",
+      "resting": 3,
+      "sequence": 1,
+      "trades": []
+    },
+    {
+      "cancelled": 0,
+      "order_id": "b1",
+      "resting": 0,
+      "sequence": 2,
+      "trades": [
+        {
+          "buyer": "taker",
+          "maker": "s1",
+          "price": 100,
+          "quantity": 2,
+          "seller": "maker",
+          "sequence": 2,
+          "taker": "b1",
+          "trade_id": 1
+        }
+      ]
+    }
+  ],
+  "schema_version": "1.0",
+  "snapshot_round_trip_equal": true,
+  "source": "simulated exchange commands",
+  "state": {
+    "asks": [
+      {
+        "price": 100,
+        "quantity": 1
+      }
+    ],
+    "balances": {
+      "maker": {
+        "cash": 200,
+        "inventory": -2
+      },
+      "taker": {
+        "cash": -200,
+        "inventory": 2
+      }
+    },
+    "bids": [],
+    "orders": [
+      {
+        "order_id": "s1",
+        "participant": "maker",
+        "price": 100,
+        "quantity": 1,
+        "sequence": 1,
+        "side": "sell"
+      }
+    ],
+    "sequence": 2,
+    "trades": [
+      {
+        "buyer": "taker",
+        "maker": "s1",
+        "price": 100,
+        "quantity": 2,
+        "seller": "maker",
+        "sequence": 2,
+        "taker": "b1",
+        "trade_id": 1
+      }
+    ]
+  }
+}

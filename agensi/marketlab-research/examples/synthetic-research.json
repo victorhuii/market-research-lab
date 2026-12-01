@@ -1,0 +1,1694 @@
+{
+  "audit": {
+    "crossed_books": 0,
+    "duplicate_timestamps": 0,
+    "large_gaps": 0,
+    "missingness": 0,
+    "note": "Gaps > 5\u00d7 median are flagged. No imputation. Event horizons vary in wall-clock duration.",
+    "rows": 300,
+    "sessions": {
+      "session-01": 60,
+      "session-02": 60,
+      "session-03": 60,
+      "session-04": 60,
+      "session-05": 60
+    },
+    "symbol": "DEMO",
+    "typical_interval_ms": 1000,
+    "units": "integer price ticks; integer quantity units; epoch or relative milliseconds"
+  },
+  "dataset_sha256": "9f762f7327c235e392e715d1ff255acba83ed8e0253e997e5f9cf4cf9424dda6",
+  "features": [
+    "spread",
+    "imbalance",
+    "return_1",
+    "return_5",
+    "volatility_10",
+    "signed_trade_quantity"
+  ],
+  "frames": [
+    {
+      "ask": 9940,
+      "ask_size": 22,
+      "bid": 9938,
+      "bid_size": 17,
+      "mid": 9939.0,
+      "probabilities": null,
+      "session": "session-05",
+      "signal": 0.0,
+      "symbol": "DEMO",
+      "timestamp": 345600000,
+      "trade_price": 9940,
+      "trade_quantity": 14,
+      "trade_side": "buy"
+    },
+    {
+      "ask": 9939,
+      "ask_size": 16,
+      "bid": 9937,
+      "bid_size": 11,
+      "mid": 9938.0,
+      "probabilities": null,
+      "session": "session-05",
+      "signal": 0.0,
+      "symbol": "DEMO",
+      "timestamp": 345601000,
+      "trade_price": 9939,
+      "trade_quantity": 36,
+      "trade_side": "buy"
+    },
+    {
+      "ask": 9941,
+      "ask_size": 20,
+      "bid": 9937,
+      "bid_size": 27,
+      "mid": 9939.0,
+      "probabilities": null,
+      "session": "session-05",
+      "signal": 0.0,
+      "symbol": "DEMO",
+      "timestamp": 345602000,
+      "trade_price": 9941,
+      "trade_quantity": 11,
+      "trade_side": "buy"
+    },
+    {
+      "ask": 9939,
+      "ask_size": 19,
+      "bid": 9937,
+      "bid_size": 9,
+      "mid": 9938.0,
+      "probabilities": null,
+      "session": "session-05",
+      "signal": 0.0,
+      "symbol": "DEMO",
+      "timestamp": 345603000,
+      "trade_price": 9939,
+      "trade_quantity": 20,
+      "trade_side": "buy"
+    },
+    {
+      "ask": 9938,
+      "ask_size": 14,
+      "bid": 9936,
+      "bid_size": 17,
+      "mid": 9937.0,
+      "probabilities": null,
+      "session": "session-05",
+      "signal": 0.0,
+      "symbol": "DEMO",
+      "timestamp": 345604000,
+      "trade_price": 9938,
+      "trade_quantity": 10,
+      "trade_side": "buy"
+    },
+    {
+      "ask": 9939,
+      "ask_size": 18,
+      "bid": 9935,
+      "bid_size": 16,
+      "mid": 9937.0,
+      "probabilities": null,
+      "session": "session-05",
+      "signal": 0.0,
+      "symbol": "DEMO",
+      "timestamp": 345605000,
+      "trade_price": 9935,
+      "trade_quantity": 34,
+      "trade_side": "sell"
+    },
+    {
+      "ask": 9939,
+      "ask_size": 25,
+      "bid": 9937,
+      "bid_size": 14,
+      "mid": 9938.0,
+      "probabilities": null,
+      "session": "session-05",
+      "signal": 0.0,
+      "symbol": "DEMO",
+      "timestamp": 345606000,
+      "trade_price": 0,
+      "trade_quantity": 0,
+      "trade_side": "none"
+    },
+    {
+      "ask": 9939,
+      "ask_size": 32,
+      "bid": 9937,
+      "bid_size": 16,
+      "mid": 9938.0,
+      "probabilities": null,
+      "session": "session-05",
+      "signal": 0.0,
+      "symbol": "DEMO",
+      "timestamp": 345607000,
+      "trade_price": 9937,
+      "trade_quantity": 15,
+      "trade_side": "sell"
+    },
+    {
+      "ask": 9939,
+      "ask_size": 18,
+      "bid": 9937,
+      "bid_size": 25,
+      "mid": 9938.0,
+      "probabilities": null,
+      "session": "session-05",
+      "signal": 0.0,
+      "symbol": "DEMO",
+      "timestamp": 345608000,
+      "trade_price": 9939,
+      "trade_quantity": 21,
+      "trade_side": "buy"
+    },
+    {
+      "ask": 9940,
+      "ask_size": 11,
+      "bid": 9936,
+      "bid_size": 40,
+      "mid": 9938.0,
+      "probabilities": null,
+      "session": "session-05",
+      "signal": 0.0,
+      "symbol": "DEMO",
+      "timestamp": 345609000,
+      "trade_price": 9936,
+      "trade_quantity": 7,
+      "trade_side": "sell"
+    },
+    {
+      "ask": 9939,
+      "ask_size": 6,
+      "bid": 9937,
+      "bid_size": 31,
+      "mid": 9938.0,
+      "probabilities": [
+        0.24508793137391083,
+        0.1674804282584718,
+        0.5874316403676174
+      ],
+      "session": "session-05",
+      "signal": 0.3423437089937066,
+      "symbol": "DEMO",
+      "timestamp": 345610000,
+      "trade_price": 9939,
+      "trade_quantity": 19,
+      "trade_side": "buy"
+    },
+    {
+      "ask": 9940,
+      "ask_size": 7,
+      "bid": 9936,
+      "bid_size": 33,
+      "mid": 9938.0,
+      "probabilities": [
+        0.27129339782937195,
+        0.21770779809563148,
+        0.5109988040749965
+      ],
+      "session": "session-05",
+      "signal": 0.23970540624562459,
+      "symbol": "DEMO",
+      "timestamp": 345611000,
+      "trade_price": 9940,
+      "trade_quantity": 16,
+      "trade_side": "buy"
+    },
+    {
+      "ask": 9940,
+      "ask_size": 4,
+      "bid": 9938,
+      "bid_size": 31,
+      "mid": 9939.0,
+      "probabilities": [
+        0.16715331691118798,
+        0.29954176710496144,
+        0.5333049159838507
+      ],
+      "session": "session-05",
+      "signal": 0.3661515990726627,
+      "symbol": "DEMO",
+      "timestamp": 345612000,
+      "trade_price": 9938,
+      "trade_quantity": 7,
+      "trade_side": "sell"
+    },
+    {
+      "ask": 9939,
+      "ask_size": 7,
+      "bid": 9937,
+      "bid_size": 31,
+      "mid": 9938.0,
+      "probabilities": [
+        0.19019147588483198,
+        0.25124703968057893,
+        0.5585614844345892
+      ],
+      "session": "session-05",
+      "signal": 0.3683700085497572,
+      "symbol": "DEMO",
+      "timestamp": 345613000,
+      "trade_price": 0,
+      "trade_quantity": 0,
+      "trade_side": "none"
+    },
+    {
+      "ask": 9939,
+      "ask_size": 1,
+      "bid": 9937,
+      "bid_size": 38,
+      "mid": 9938.0,
+      "probabilities": [
+        0.10244926851615299,
+        0.3169512981164222,
+        0.5805994333674248
+      ],
+      "session": "session-05",
+      "signal": 0.4781501648512718,
+      "symbol": "DEMO",
+      "timestamp": 345614000,
+      "trade_price": 9939,
+      "trade_quantity": 25,
+      "trade_side": "buy"
+    },
+    {
+      "ask": 9940,
+      "ask_size": 7,
+      "bid": 9938,
+      "bid_size": 37,
+      "mid": 9939.0,
+      "probabilities": [
+        0.15886238722276794,
+        0.286577781036881,
+        0.5545598317403511
+      ],
+      "session": "session-05",
+      "signal": 0.39569744451758315,
+      "symbol": "DEMO",
+      "timestamp": 345615000,
+      "trade_price": 9940,
+      "trade_quantity": 19,
+      "trade_side": "buy"
+    },
+    {
+      "ask": 9941,
+      "ask_size": 8,
+      "bid": 9939,
+      "bid_size": 31,
+      "mid": 9940.0,
+      "probabilities": [
+        0.15487703140407647,
+        0.2481849988935481,
+        0.5969379697023754
+      ],
+      "session": "session-05",
+      "signal": 0.44206093829829896,
+      "symbol": "DEMO",
+      "timestamp": 345616000,
+      "trade_price": 9941,
+      "trade_quantity": 40,
+      "trade_side": "buy"
+    },
+    {
+      "ask": 9942,
+      "ask_size": 6,
+      "bid": 9940,
+      "bid_size": 32,
+      "mid": 9941.0,
+      "probabilities": [
+        0.14853363657720792,
+        0.36432065350520043,
+        0.4871457099175916
+      ],
+      "session": "session-05",
+      "signal": 0.3386120733403837,
+      "symbol": "DEMO",
+      "timestamp": 345617000,
+      "trade_price": 9940,
+      "trade_quantity": 38,
+      "trade_side": "sell"
+    },
+    {
+      "ask": 9942,
+      "ask_size": 32,
+      "bid": 9940,
+      "bid_size": 11,
+      "mid": 9941.0,
+      "probabilities": [
+        0.2751573198747698,
+        0.32317405068372157,
+        0.40166862944150855
+      ],
+      "session": "session-05",
+      "signal": 0.12651130956673873,
+      "symbol": "DEMO",
+      "timestamp": 345618000,
+      "trade_price": 9940,
+      "trade_quantity": 19,
+      "trade_side": "sell"
+    },
+    {
+      "ask": 9943,
+      "ask_size": 35,
+      "bid": 9941,
+      "bid_size": 1,
+      "mid": 9942.0,
+      "probabilities": [
+        0.38555839534113656,
+        0.2581007601823406,
+        0.35634084447652287
+      ],
+      "session": "session-05",
+      "signal": -0.029217550864613695,
+      "symbol": "DEMO",
+      "timestamp": 345619000,
+      "trade_price": 9943,
+      "trade_quantity": 4,
+      "trade_side": "buy"
+    },
+    {
+      "ask": 9943,
+      "ask_size": 36,
+      "bid": 9941,
+      "bid_size": 2,
+      "mid": 9942.0,
+      "probabilities": [
+        0.38925459614511543,
+        0.26008980211352983,
+        0.35065560174135485
+      ],
+      "session": "session-05",
+      "signal": -0.03859899440376058,
+      "symbol": "DEMO",
+      "timestamp": 345620000,
+      "trade_price": 9941,
+      "trade_quantity": 8,
+      "trade_side": "sell"
+    },
+    {
+      "ask": 9943,
+      "ask_size": 39,
+      "bid": 9941,
+      "bid_size": 10,
+      "mid": 9942.0,
+      "probabilities": [
+        0.3561108621001667,
+        0.28849384369727615,
+        0.3553952942025571
+      ],
+      "session": "session-05",
+      "signal": -0.0007155678976095703,
+      "symbol": "DEMO",
+      "timestamp": 345621000,
+      "trade_price": 9941,
+      "trade_quantity": 24,
+      "trade_side": "sell"
+    },
+    {
+      "ask": 9945,
+      "ask_size": 29,
+      "bid": 9941,
+      "bid_size": 9,
+      "mid": 9943.0,
+      "probabilities": [
+        0.4819310742217693,
+        0.1893871157502725,
+        0.3286818100279582
+      ],
+      "session": "session-05",
+      "signal": -0.15324926419381107,
+      "symbol": "DEMO",
+      "timestamp": 345622000,
+      "trade_price": 9945,
+      "trade_quantity": 18,
+      "trade_side": "buy"
+    },
+    {
+      "ask": 9943,
+      "ask_size": 28,
+      "bid": 9941,
+      "bid_size": 3,
+      "mid": 9942.0,
+      "probabilities": [
+        0.44557378332647357,
+        0.20546848524365974,
+        0.34895773142986664
+      ],
+      "session": "session-05",
+      "signal": -0.09661605189660694,
+      "symbol": "DEMO",
+      "timestamp": 345623000,
+      "trade_price": 9943,
+      "trade_quantity": 6,
+      "trade_side": "buy"
+    },
+    {
+      "ask": 9944,
+      "ask_size": 26,
+      "bid": 9942,
+      "bid_size": 18,
+      "mid": 9943.0,
+      "probabilities": [
+        0.3633655533160632,
+        0.23941412469324905,
+        0.3972203219906878
+      ],
+      "session": "session-05",
+      "signal": 0.033854768674624613,
+      "symbol": "DEMO",
+      "timestamp": 345624000,
+      "trade_price": 9944,
+      "trade_quantity": 1,
+      "trade_side": "buy"
+    },
+    {
+      "ask": 9945,
+      "ask_size": 9,
+      "bid": 9943,
+      "bid_size": 18,
+      "mid": 9944.0,
+      "probabilities": [
+        0.234776252225525,
+        0.2775579113933025,
+        0.4876658363811725
+      ],
+      "session": "session-05",
+      "signal": 0.2528895841556475,
+      "symbol": "DEMO",
+      "timestamp": 345625000,
+      "trade_price": 9943,
+      "trade_quantity": 14,
+      "trade_side": "sell"
+    },
+    {
+      "ask": 9946,
+      "ask_size": 22,
+      "bid": 9944,
+      "bid_size": 24,
+      "mid": 9945.0,
+      "probabilities": [
+        0.2566085362724158,
+        0.25706308853565335,
+        0.48632837519193095
+      ],
+      "session": "session-05",
+      "signal": 0.22971983891951514,
+      "symbol": "DEMO",
+      "timestamp": 345626000,
+      "trade_price": 0,
+      "trade_quantity": 0,
+      "trade_side": "none"
+    },
+    {
+      "ask": 9946,
+      "ask_size": 11,
+      "bid": 9944,
+      "bid_size": 32,
+      "mid": 9945.0,
+      "probabilities": [
+        0.2032500382995105,
+        0.22417734553817145,
+        0.5725726161623181
+      ],
+      "session": "session-05",
+      "signal": 0.36932257786280764,
+      "symbol": "DEMO",
+      "timestamp": 345627000,
+      "trade_price": 9946,
+      "trade_quantity": 9,
+      "trade_side": "buy"
+    },
+    {
+      "ask": 9946,
+      "ask_size": 6,
+      "bid": 9944,
+      "bid_size": 32,
+      "mid": 9945.0,
+      "probabilities": [
+        0.1584280997818224,
+        0.20031251448739731,
+        0.6412593857307803
+      ],
+      "session": "session-05",
+      "signal": 0.48283128594895797,
+      "symbol": "DEMO",
+      "timestamp": 345628000,
+      "trade_price": 9946,
+      "trade_quantity": 21,
+      "trade_side": "buy"
+    },
+    {
+      "ask": 9946,
+      "ask_size": 23,
+      "bid": 9944,
+      "bid_size": 19,
+      "mid": 9945.0,
+      "probabilities": [
+        0.2604505358130599,
+        0.26768772038828564,
+        0.47186174379865437
+      ],
+      "session": "session-05",
+      "signal": 0.21141120798559448,
+      "symbol": "DEMO",
+      "timestamp": 345629000,
+      "trade_price": 9946,
+      "trade_quantity": 4,
+      "trade_side": "buy"
+    },
+    {
+      "ask": 9947,
+      "ask_size": 23,
+      "bid": 9945,
+      "bid_size": 23,
+      "mid": 9946.0,
+      "probabilities": [
+        0.2853547805169736,
+        0.26060643698245606,
+        0.45403878250057045
+      ],
+      "session": "session-05",
+      "signal": 0.16868400198359684,
+      "symbol": "DEMO",
+      "timestamp": 345630000,
+      "trade_price": 0,
+      "trade_quantity": 0,
+      "trade_side": "none"
+    },
+    {
+      "ask": 9947,
+      "ask_size": 19,
+      "bid": 9945,
+      "bid_size": 19,
+      "mid": 9946.0,
+      "probabilities": [
+        0.3094399387408402,
+        0.22567021596627737,
+        0.4648898452928825
+      ],
+      "session": "session-05",
+      "signal": 0.15544990655204233,
+      "symbol": "DEMO",
+      "timestamp": 345631000,
+      "trade_price": 9947,
+      "trade_quantity": 8,
+      "trade_side": "buy"
+    },
+    {
+      "ask": 9946,
+      "ask_size": 14,
+      "bid": 9944,
+      "bid_size": 22,
+      "mid": 9945.0,
+      "probabilities": [
+        0.4132539641794561,
+        0.09696820828558822,
+        0.48977782753495563
+      ],
+      "session": "session-05",
+      "signal": 0.07652386335549954,
+      "symbol": "DEMO",
+      "timestamp": 345632000,
+      "trade_price": 9946,
+      "trade_quantity": 39,
+      "trade_side": "buy"
+    },
+    {
+      "ask": 9945,
+      "ask_size": 26,
+      "bid": 9943,
+      "bid_size": 14,
+      "mid": 9944.0,
+      "probabilities": [
+        0.543138731475706,
+        0.13688043969409963,
+        0.31998082883019446
+      ],
+      "session": "session-05",
+      "signal": -0.22315790264551155,
+      "symbol": "DEMO",
+      "timestamp": 345633000,
+      "trade_price": 9943,
+      "trade_quantity": 14,
+      "trade_side": "sell"
+    },
+    {
+      "ask": 9945,
+      "ask_size": 37,
+      "bid": 9943,
+      "bid_size": 1,
+      "mid": 9944.0,
+      "probabilities": [
+        0.6299187091660433,
+        0.13692185868686846,
+        0.2331594321470882
+      ],
+      "session": "session-05",
+      "signal": -0.3967592770189551,
+      "symbol": "DEMO",
+      "timestamp": 345634000,
+      "trade_price": 9945,
+      "trade_quantity": 11,
+      "trade_side": "buy"
+    },
+    {
+      "ask": 9944,
+      "ask_size": 48,
+      "bid": 9942,
+      "bid_size": 1,
+      "mid": 9943.0,
+      "probabilities": [
+        0.6812169125138291,
+        0.12288600099895365,
+        0.19589708648721732
+      ],
+      "session": "session-05",
+      "signal": -0.4853198260266118,
+      "symbol": "DEMO",
+      "timestamp": 345635000,
+      "trade_price": 0,
+      "trade_quantity": 0,
+      "trade_side": "none"
+    },
+    {
+      "ask": 9945,
+      "ask_size": 43,
+      "bid": 9941,
+      "bid_size": 1,
+      "mid": 9943.0,
+      "probabilities": [
+        0.614581563440173,
+        0.2075723248669743,
+        0.17784611169285278
+      ],
+      "session": "session-05",
+      "signal": -0.4367354517473202,
+      "symbol": "DEMO",
+      "timestamp": 345636000,
+      "trade_price": 9941,
+      "trade_quantity": 2,
+      "trade_side": "sell"
+    },
+    {
+      "ask": 9944,
+      "ask_size": 38,
+      "bid": 9942,
+      "bid_size": 1,
+      "mid": 9943.0,
+      "probabilities": [
+        0.46746483064958927,
+        0.3024837926746959,
+        0.2300513766757149
+      ],
+      "session": "session-05",
+      "signal": -0.23741345397387437,
+      "symbol": "DEMO",
+      "timestamp": 345637000,
+      "trade_price": 9942,
+      "trade_quantity": 17,
+      "trade_side": "sell"
+    },
+    {
+      "ask": 9943,
+      "ask_size": 41,
+      "bid": 9941,
+      "bid_size": 1,
+      "mid": 9942.0,
+      "probabilities": [
+        0.566099420535663,
+        0.17197268021476414,
+        0.2619278992495728
+      ],
+      "session": "session-05",
+      "signal": -0.30417152128609015,
+      "symbol": "DEMO",
+      "timestamp": 345638000,
+      "trade_price": 9943,
+      "trade_quantity": 20,
+      "trade_side": "buy"
+    },
+    {
+      "ask": 9944,
+      "ask_size": 28,
+      "bid": 9940,
+      "bid_size": 7,
+      "mid": 9942.0,
+      "probabilities": [
+        0.6053173896808741,
+        0.15097265359643292,
+        0.243709956722693
+      ],
+      "session": "session-05",
+      "signal": -0.3616074329581811,
+      "symbol": "DEMO",
+      "timestamp": 345639000,
+      "trade_price": 9944,
+      "trade_quantity": 25,
+      "trade_side": "buy"
+    },
+    {
+      "ask": 9944,
+      "ask_size": 27,
+      "bid": 9940,
+      "bid_size": 14,
+      "mid": 9942.0,
+      "probabilities": [
+        0.2259876828021181,
+        0.4952572584613436,
+        0.27875505873653833
+      ],
+      "session": "session-05",
+      "signal": 0.05276737593442024,
+      "symbol": "DEMO",
+      "timestamp": 345640000,
+      "trade_price": 9940,
+      "trade_quantity": 19,
+      "trade_side": "sell"
+    },
+    {
+      "ask": 9943,
+      "ask_size": 11,
+      "bid": 9941,
+      "bid_size": 9,
+      "mid": 9942.0,
+      "probabilities": [
+        0.13790380976553976,
+        0.5642824532788149,
+        0.2978137369556454
+      ],
+      "session": "session-05",
+      "signal": 0.15990992719010563,
+      "symbol": "DEMO",
+      "timestamp": 345641000,
+      "trade_price": 9941,
+      "trade_quantity": 33,
+      "trade_side": "sell"
+    },
+    {
+      "ask": 9943,
+      "ask_size": 27,
+      "bid": 9941,
+      "bid_size": 12,
+      "mid": 9942.0,
+      "probabilities": [
+        0.14277934144297347,
+        0.5796137118936567,
+        0.2776069466633698
+      ],
+      "session": "session-05",
+      "signal": 0.13482760522039636,
+      "symbol": "DEMO",
+      "timestamp": 345642000,
+      "trade_price": 9941,
+      "trade_quantity": 18,
+      "trade_side": "sell"
+    },
+    {
+      "ask": 9944,
+      "ask_size": 22,
+      "bid": 9940,
+      "bid_size": 15,
+      "mid": 9942.0,
+      "probabilities": [
+        0.09146086581879302,
+        0.6797084354934669,
+        0.22883069868774003
+      ],
+      "session": "session-05",
+      "signal": 0.137369832868947,
+      "symbol": "DEMO",
+      "timestamp": 345643000,
+      "trade_price": 9940,
+      "trade_quantity": 34,
+      "trade_side": "sell"
+    },
+    {
+      "ask": 9943,
+      "ask_size": 14,
+      "bid": 9941,
+      "bid_size": 28,
+      "mid": 9942.0,
+      "probabilities": [
+        0.04982611479975368,
+        0.6542849135676231,
+        0.29588897163262334
+      ],
+      "session": "session-05",
+      "signal": 0.24606285683286966,
+      "symbol": "DEMO",
+      "timestamp": 345644000,
+      "trade_price": 9941,
+      "trade_quantity": 24,
+      "trade_side": "sell"
+    },
+    {
+      "ask": 9944,
+      "ask_size": 6,
+      "bid": 9942,
+      "bid_size": 30,
+      "mid": 9943.0,
+      "probabilities": [
+        0.059097361034604515,
+        0.5239039389623419,
+        0.41699870000305367
+      ],
+      "session": "session-05",
+      "signal": 0.35790133896844917,
+      "symbol": "DEMO",
+      "timestamp": 345645000,
+      "trade_price": 9944,
+      "trade_quantity": 5,
+      "trade_side": "buy"
+    },
+    {
+      "ask": 9945,
+      "ask_size": 1,
+      "bid": 9941,
+      "bid_size": 38,
+      "mid": 9943.0,
+      "probabilities": [
+        0.05801949274507956,
+        0.5387107379467705,
+        0.40326976930814995
+      ],
+      "session": "session-05",
+      "signal": 0.3452502765630704,
+      "symbol": "DEMO",
+      "timestamp": 345646000,
+      "trade_price": 9941,
+      "trade_quantity": 21,
+      "trade_side": "sell"
+    },
+    {
+      "ask": 9946,
+      "ask_size": 1,
+      "bid": 9942,
+      "bid_size": 42,
+      "mid": 9944.0,
+      "probabilities": [
+        0.09625178859848764,
+        0.4411417420217442,
+        0.4626064693797682
+      ],
+      "session": "session-05",
+      "signal": 0.36635468078128053,
+      "symbol": "DEMO",
+      "timestamp": 345647000,
+      "trade_price": 9942,
+      "trade_quantity": 23,
+      "trade_side": "sell"
+    },
+    {
+      "ask": 9945,
+      "ask_size": 3,
+      "bid": 9943,
+      "bid_size": 40,
+      "mid": 9944.0,
+      "probabilities": [
+        0.03248234405832919,
+        0.5092688234018551,
+        0.4582488325398158
+      ],
+      "session": "session-05",
+      "signal": 0.4257664884814866,
+      "symbol": "DEMO",
+      "timestamp": 345648000,
+      "trade_price": 9945,
+      "trade_quantity": 18,
+      "trade_side": "buy"
+    },
+    {
+      "ask": 9945,
+      "ask_size": 17,
+      "bid": 9943,
+      "bid_size": 24,
+      "mid": 9944.0,
+      "probabilities": [
+        0.05323643359110606,
+        0.5532040843292146,
+        0.3935594820796793
+      ],
+      "session": "session-05",
+      "signal": 0.3403230484885732,
+      "symbol": "DEMO",
+      "timestamp": 345649000,
+      "trade_price": 9945,
+      "trade_quantity": 19,
+      "trade_side": "buy"
+    },
+    {
+      "ask": 9945,
+      "ask_size": 7,
+      "bid": 9943,
+      "bid_size": 27,
+      "mid": 9944.0,
+      "probabilities": [
+        0.04662300109977006,
+        0.5221676759164359,
+        0.43120932298379416
+      ],
+      "session": "session-05",
+      "signal": 0.3845863218840241,
+      "symbol": "DEMO",
+      "timestamp": 345650000,
+      "trade_price": 9945,
+      "trade_quantity": 22,
+      "trade_side": "buy"
+    },
+    {
+      "ask": 9946,
+      "ask_size": 15,
+      "bid": 9942,
+      "bid_size": 26,
+      "mid": 9944.0,
+      "probabilities": [
+        0.06483615907891499,
+        0.6370343287270076,
+        0.2981295121940774
+      ],
+      "session": "session-05",
+      "signal": 0.23329335311516242,
+      "symbol": "DEMO",
+      "timestamp": 345651000,
+      "trade_price": 9942,
+      "trade_quantity": 21,
+      "trade_side": "sell"
+    },
+    {
+      "ask": 9946,
+      "ask_size": 10,
+      "bid": 9944,
+      "bid_size": 21,
+      "mid": 9945.0,
+      "probabilities": [
+        0.08989784262900752,
+        0.45115190368642927,
+        0.4589502536845632
+      ],
+      "session": "session-05",
+      "signal": 0.3690524110555557,
+      "symbol": "DEMO",
+      "timestamp": 345652000,
+      "trade_price": 9946,
+      "trade_quantity": 34,
+      "trade_side": "buy"
+    },
+    {
+      "ask": 9945,
+      "ask_size": 19,
+      "bid": 9943,
+      "bid_size": 14,
+      "mid": 9944.0,
+      "probabilities": [
+        0.2640160974716282,
+        0.3017757627261516,
+        0.4342081398022202
+      ],
+      "session": "session-05",
+      "signal": 0.17019204233059204,
+      "symbol": "DEMO",
+      "timestamp": 345653000,
+      "trade_price": 0,
+      "trade_quantity": 0,
+      "trade_side": "none"
+    },
+    {
+      "ask": 9944,
+      "ask_size": 32,
+      "bid": 9942,
+      "bid_size": 4,
+      "mid": 9943.0,
+      "probabilities": [
+        0.5559075679493859,
+        0.182231535421022,
+        0.2618608966295921
+      ],
+      "session": "session-05",
+      "signal": -0.2940466713197938,
+      "symbol": "DEMO",
+      "timestamp": 345654000,
+      "trade_price": 9942,
+      "trade_quantity": 22,
+      "trade_side": "sell"
+    },
+    {
+      "ask": 9943,
+      "ask_size": 35,
+      "bid": 9941,
+      "bid_size": 7,
+      "mid": 9942.0,
+      "probabilities": [
+        0.5983829689178394,
+        0.13090532144987946,
+        0.27071170963228125
+      ],
+      "session": "session-05",
+      "signal": -0.3276712592855581,
+      "symbol": "DEMO",
+      "timestamp": 345655000,
+      "trade_price": 9943,
+      "trade_quantity": 12,
+      "trade_side": "buy"
+    },
+    {
+      "ask": 9943,
+      "ask_size": 33,
+      "bid": 9939,
+      "bid_size": 20,
+      "mid": 9941.0,
+      "probabilities": [
+        0.693466418262328,
+        0.09419758659630939,
+        0.21233599514136262
+      ],
+      "session": "session-05",
+      "signal": -0.48113042312096543,
+      "symbol": "DEMO",
+      "timestamp": 345656000,
+      "trade_price": 9939,
+      "trade_quantity": 13,
+      "trade_side": "sell"
+    },
+    {
+      "ask": 9941,
+      "ask_size": 23,
+      "bid": 9939,
+      "bid_size": 9,
+      "mid": 9940.0,
+      "probabilities": [
+        0.5647717512587068,
+        0.2169637336155484,
+        0.21826451512574477
+      ],
+      "session": "session-05",
+      "signal": -0.3465072361329621,
+      "symbol": "DEMO",
+      "timestamp": 345657000,
+      "trade_price": 9939,
+      "trade_quantity": 39,
+      "trade_side": "sell"
+    },
+    {
+      "ask": 9940,
+      "ask_size": 28,
+      "bid": 9938,
+      "bid_size": 16,
+      "mid": 9939.0,
+      "probabilities": [
+        0.5457739474967023,
+        0.2168671163487812,
+        0.23735893615451664
+      ],
+      "session": "session-05",
+      "signal": -0.30841501134218563,
+      "symbol": "DEMO",
+      "timestamp": 345658000,
+      "trade_price": 9938,
+      "trade_quantity": 40,
+      "trade_side": "sell"
+    },
+    {
+      "ask": 9940,
+      "ask_size": 27,
+      "bid": 9936,
+      "bid_size": 14,
+      "mid": 9938.0,
+      "probabilities": [
+        0.6550431296377863,
+        0.14459073416755266,
+        0.20036613619466104
+      ],
+      "session": "session-05",
+      "signal": -0.4546769934431253,
+      "symbol": "DEMO",
+      "timestamp": 345659000,
+      "trade_price": 9936,
+      "trade_quantity": 12,
+      "trade_side": "sell"
+    }
+  ],
+  "labels": [
+    "down",
+    "flat",
+    "up"
+  ],
+  "limitations": [
+    "Synthetic demo does not establish real market profitability.",
+    "Top-of-book depth cannot identify exact queue position or own market impact.",
+    "One unit per quote; each activation cancels/replaces the prior quote; latency is in events.",
+    "Session P&L is marked at final midpoint; inventory resets between sessions without liquidation cost.",
+    "Signals are zero during the 10-event warmup. Final unlabeled events receive forecasts but are excluded from prediction scoring. No annualization or independent-row significance claims.",
+    "Post-fill markout clips to session end when the full horizon is unavailable."
+  ],
+  "model_selection": [
+    {
+      "C": 0.1,
+      "validation_log_loss": 0.8241434328154978
+    },
+    {
+      "C": 1.0,
+      "validation_log_loss": 0.8288444043610739
+    },
+    {
+      "C": 10.0,
+      "validation_log_loss": 0.8312992443523187
+    }
+  ],
+  "per_session_predictions": [
+    {
+      "brier": 0.6558767036464979,
+      "calibration": [
+        {
+          "accuracy": 0.25,
+          "confidence": 0.38203604389427664,
+          "count": 4
+        },
+        {
+          "accuracy": 0.48484848484848486,
+          "confidence": 0.5133524970032838,
+          "count": 33
+        },
+        {
+          "accuracy": 0.375,
+          "confidence": 0.6429152047899747,
+          "count": 8
+        }
+      ],
+      "calibration_error": 0.08026884922233929,
+      "classes": {
+        "accuracy": 0.4444444444444444,
+        "down": {
+          "f1-score": 0.41379310344827586,
+          "precision": 0.46153846153846156,
+          "recall": 0.375,
+          "support": 16.0
+        },
+        "flat": {
+          "f1-score": 0.13333333333333333,
+          "precision": 0.09090909090909091,
+          "recall": 0.25,
+          "support": 4.0
+        },
+        "macro avg": {
+          "f1-score": 0.37078127602865235,
+          "precision": 0.3904983904983905,
+          "recall": 0.38166666666666665,
+          "support": 45.0
+        },
+        "up": {
+          "f1-score": 0.5652173913043478,
+          "precision": 0.6190476190476191,
+          "recall": 0.52,
+          "support": 25.0
+        },
+        "weighted avg": {
+          "f1-score": 0.47298795046920983,
+          "precision": 0.516098716098716,
+          "recall": 0.4444444444444444,
+          "support": 45.0
+        }
+      },
+      "confusion": [
+        [
+          6,
+          3,
+          7
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          5,
+          7,
+          13
+        ]
+      ],
+      "log_loss": 1.120876513759435,
+      "macro_f1": 0.37078127602865235,
+      "session": "session-05"
+    }
+  ],
+  "predictions": {
+    "imbalance": {
+      "brier": 0.791888888888889,
+      "calibration": [
+        {
+          "accuracy": 0.4222222222222222,
+          "confidence": 0.6599999999999998,
+          "count": 45
+        }
+      ],
+      "calibration_error": 0.2377777777777776,
+      "classes": {
+        "accuracy": 0.4222222222222222,
+        "down": {
+          "f1-score": 0.375,
+          "precision": 0.375,
+          "recall": 0.375,
+          "support": 16.0
+        },
+        "flat": {
+          "f1-score": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "support": 4.0
+        },
+        "macro avg": {
+          "f1-score": 0.3175925925925926,
+          "precision": 0.3416666666666666,
+          "recall": 0.29833333333333334,
+          "support": 45.0
+        },
+        "up": {
+          "f1-score": 0.5777777777777777,
+          "precision": 0.65,
+          "recall": 0.52,
+          "support": 25.0
+        },
+        "weighted avg": {
+          "f1-score": 0.45432098765432094,
+          "precision": 0.49444444444444446,
+          "recall": 0.4222222222222222,
+          "support": 45.0
+        }
+      },
+      "confusion": [
+        [
+          6,
+          5,
+          5
+        ],
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          8,
+          4,
+          13
+        ]
+      ],
+      "log_loss": 1.349727531625149,
+      "macro_f1": 0.3175925925925926
+    },
+    "logistic": {
+      "brier": 0.6558767036464979,
+      "calibration": [
+        {
+          "accuracy": 0.25,
+          "confidence": 0.38203604389427664,
+          "count": 4
+        },
+        {
+          "accuracy": 0.48484848484848486,
+          "confidence": 0.5133524970032838,
+          "count": 33
+        },
+        {
+          "accuracy": 0.375,
+          "confidence": 0.6429152047899747,
+          "count": 8
+        }
+      ],
+      "calibration_error": 0.08026884922233929,
+      "classes": {
+        "accuracy": 0.4444444444444444,
+        "down": {
+          "f1-score": 0.41379310344827586,
+          "precision": 0.46153846153846156,
+          "recall": 0.375,
+          "support": 16.0
+        },
+        "flat": {
+          "f1-score": 0.13333333333333333,
+          "precision": 0.09090909090909091,
+          "recall": 0.25,
+          "support": 4.0
+        },
+        "macro avg": {
+          "f1-score": 0.37078127602865235,
+          "precision": 0.3904983904983905,
+          "recall": 0.38166666666666665,
+          "support": 45.0
+        },
+        "up": {
+          "f1-score": 0.5652173913043478,
+          "precision": 0.6190476190476191,
+          "recall": 0.52,
+          "support": 25.0
+        },
+        "weighted avg": {
+          "f1-score": 0.47298795046920983,
+          "precision": 0.516098716098716,
+          "recall": 0.4444444444444444,
+          "support": 45.0
+        }
+      },
+      "confusion": [
+        [
+          6,
+          3,
+          7
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          5,
+          7,
+          13
+        ]
+      ],
+      "log_loss": 1.120876513759435,
+      "macro_f1": 0.37078127602865235
+    },
+    "majority": {
+      "brier": 0.5852762024784711,
+      "calibration": [
+        {
+          "accuracy": 0.5555555555555556,
+          "confidence": 0.42753623188405804,
+          "count": 45
+        }
+      ],
+      "calibration_error": 0.12801932367149754,
+      "classes": {
+        "accuracy": 0.5555555555555556,
+        "down": {
+          "f1-score": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "support": 16.0
+        },
+        "flat": {
+          "f1-score": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "support": 4.0
+        },
+        "macro avg": {
+          "f1-score": 0.2380952380952381,
+          "precision": 0.1851851851851852,
+          "recall": 0.3333333333333333,
+          "support": 45.0
+        },
+        "up": {
+          "f1-score": 0.7142857142857143,
+          "precision": 0.5555555555555556,
+          "recall": 1.0,
+          "support": 25.0
+        },
+        "weighted avg": {
+          "f1-score": 0.39682539682539686,
+          "precision": 0.30864197530864196,
+          "recall": 0.5555555555555556,
+          "support": 45.0
+        }
+      },
+      "confusion": [
+        [
+          0,
+          0,
+          16
+        ],
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          25
+        ]
+      ],
+      "log_loss": 0.964105172735802,
+      "macro_f1": 0.2380952380952381
+    }
+  },
+  "provenance": "seeded synthetic demonstration",
+  "sample_counts": {
+    "test": 45,
+    "train": 135,
+    "validation": 45
+  },
+  "schema_version": "1.0",
+  "selected_C": 0.1,
+  "settings": {
+    "fee_bps": 1.0,
+    "half_spread": 1,
+    "horizon": 5,
+    "latency": 1,
+    "position_limit": 10,
+    "seed": 12,
+    "tick_value": 0.01
+  },
+  "source": "synthetic",
+  "splits": {
+    "test": [
+      "session-05"
+    ],
+    "train": [
+      "session-01",
+      "session-02",
+      "session-03"
+    ],
+    "validation": [
+      "session-04"
+    ]
+  },
+  "strategies": [
+    {
+      "drawdown": 0.339367,
+      "fees": 0.427491,
+      "fill": "touch",
+      "fill_rate": 0.3644067796610169,
+      "fills": 43,
+      "max_inventory": 8,
+      "pnl": 0.002509,
+      "sessions": [
+        {
+          "drawdown": 0.339367,
+          "fees": 0.427491,
+          "fill_rate": 0.3644067796610169,
+          "fills": 43,
+          "max_inventory": 8,
+          "mean_markout": 0.0065116279069767444,
+          "opportunities": 118,
+          "pnl": 0.002509,
+          "session": "session-05",
+          "turnover": 4274.91
+        }
+      ],
+      "strategy": "fixed",
+      "turnover": 4274.91
+    },
+    {
+      "drawdown": 0.279707,
+      "fees": 0.228643,
+      "fill": "through",
+      "fill_rate": 0.19491525423728814,
+      "fills": 23,
+      "max_inventory": 5,
+      "pnl": -0.198643,
+      "sessions": [
+        {
+          "drawdown": 0.279707,
+          "fees": 0.228643,
+          "fill_rate": 0.19491525423728814,
+          "fills": 23,
+          "max_inventory": 5,
+          "mean_markout": -0.004347826086956522,
+          "opportunities": 118,
+          "pnl": -0.198643,
+          "session": "session-05",
+          "turnover": 2286.43
+        }
+      ],
+      "strategy": "fixed",
+      "turnover": 2286.43
+    },
+    {
+      "drawdown": 0.21976300000000001,
+      "fees": 0.248529,
+      "fill": "queue",
+      "fill_rate": 0.211864406779661,
+      "fills": 25,
+      "max_inventory": 5,
+      "pnl": -0.198529,
+      "sessions": [
+        {
+          "drawdown": 0.219763,
+          "fees": 0.248529,
+          "fill_rate": 0.211864406779661,
+          "fills": 25,
+          "max_inventory": 5,
+          "mean_markout": 0.0068,
+          "opportunities": 118,
+          "pnl": -0.198529,
+          "session": "session-05",
+          "turnover": 2485.29
+        }
+      ],
+      "strategy": "fixed",
+      "turnover": 2485.29
+    },
+    {
+      "drawdown": 0.32942099999999996,
+      "fees": 0.4076,
+      "fill": "touch",
+      "fill_rate": 0.3474576271186441,
+      "fills": 41,
+      "max_inventory": 6,
+      "pnl": -0.1676,
+      "sessions": [
+        {
+          "drawdown": 0.329421,
+          "fees": 0.4076,
+          "fill_rate": 0.3474576271186441,
+          "fills": 41,
+          "max_inventory": 6,
+          "mean_markout": 0.004878048780487805,
+          "opportunities": 118,
+          "pnl": -0.1676,
+          "session": "session-05",
+          "turnover": 4076.0
+        }
+      ],
+      "strategy": "inventory",
+      "turnover": 4076.0
+    },
+    {
+      "drawdown": 0.279707,
+      "fees": 0.228643,
+      "fill": "through",
+      "fill_rate": 0.19491525423728814,
+      "fills": 23,
+      "max_inventory": 5,
+      "pnl": -0.198643,
+      "sessions": [
+        {
+          "drawdown": 0.279707,
+          "fees": 0.228643,
+          "fill_rate": 0.19491525423728814,
+          "fills": 23,
+          "max_inventory": 5,
+          "mean_markout": -0.004347826086956522,
+          "opportunities": 118,
+          "pnl": -0.198643,
+          "session": "session-05",
+          "turnover": 2286.43
+        }
+      ],
+      "strategy": "inventory",
+      "turnover": 2286.43
+    },
+    {
+      "drawdown": 0.21976300000000001,
+      "fees": 0.248529,
+      "fill": "queue",
+      "fill_rate": 0.211864406779661,
+      "fills": 25,
+      "max_inventory": 5,
+      "pnl": -0.198529,
+      "sessions": [
+        {
+          "drawdown": 0.219763,
+          "fees": 0.248529,
+          "fill_rate": 0.211864406779661,
+          "fills": 25,
+          "max_inventory": 5,
+          "mean_markout": 0.0068,
+          "opportunities": 118,
+          "pnl": -0.198529,
+          "session": "session-05",
+          "turnover": 2485.29
+        }
+      ],
+      "strategy": "inventory",
+      "turnover": 2485.29
+    },
+    {
+      "drawdown": 0.238199,
+      "fees": 0.377766,
+      "fill": "touch",
+      "fill_rate": 0.3220338983050847,
+      "fills": 38,
+      "max_inventory": 6,
+      "pnl": -0.217766,
+      "sessions": [
+        {
+          "drawdown": 0.238199,
+          "fees": 0.377766,
+          "fill_rate": 0.3220338983050847,
+          "fills": 38,
+          "max_inventory": 6,
+          "mean_markout": 0.008684210526315789,
+          "opportunities": 118,
+          "pnl": -0.217766,
+          "session": "session-05",
+          "turnover": 3777.66
+        }
+      ],
+      "strategy": "signal",
+      "turnover": 3777.66
+    },
+    {
+      "drawdown": 0.219308,
+      "fees": 0.178946,
+      "fill": "through",
+      "fill_rate": 0.15254237288135594,
+      "fills": 18,
+      "max_inventory": 4,
+      "pnl": -0.178946,
+      "sessions": [
+        {
+          "drawdown": 0.219308,
+          "fees": 0.178946,
+          "fill_rate": 0.15254237288135594,
+          "fills": 18,
+          "max_inventory": 4,
+          "mean_markout": -0.0005555555555555563,
+          "opportunities": 118,
+          "pnl": -0.178946,
+          "session": "session-05",
+          "turnover": 1789.46
+        }
+      ],
+      "strategy": "signal",
+      "turnover": 1789.46
+    },
+    {
+      "drawdown": 0.36988299999999996,
+      "fees": 0.178932,
+      "fill": "queue",
+      "fill_rate": 0.15254237288135594,
+      "fills": 18,
+      "max_inventory": 6,
+      "pnl": -0.218932,
+      "sessions": [
+        {
+          "drawdown": 0.369883,
+          "fees": 0.178932,
+          "fill_rate": 0.15254237288135594,
+          "fills": 18,
+          "max_inventory": 6,
+          "mean_markout": 0.012222222222222225,
+          "opportunities": 118,
+          "pnl": -0.218932,
+          "session": "session-05",
+          "turnover": 1789.32
+        }
+      ],
+      "strategy": "signal",
+      "turnover": 1789.32
+    }
+  ],
+  "synthetic": true
+}

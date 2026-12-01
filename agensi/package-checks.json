@@ -1,0 +1,16 @@
+{
+  "archive": "marketlab-research-1.0.0.zip",
+  "bytes": 50137,
+  "files": 20,
+  "sha256": "fadca0edbb80df6aff4c8a638d55ee4ed40e6e80a062f509891c42a22d18820b",
+  "local_checks": {
+    "root_skill": true,
+    "utf8_text_only": true,
+    "fixed_allowlist": true,
+    "no_runtime_network_or_dynamic_code": true,
+    "high_confidence_secret_patterns_clear": true,
+    "source_hashes_current": true,
+    "zip_crc_valid": true
+  },
+  "scope": "Local checks only. Not an Agensi scan, security certification or approval; intentional file output may be flagged by the marketplace."
+}

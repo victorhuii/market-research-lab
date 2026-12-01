@@ -1,0 +1,7 @@
+{
+  "source": "synthetic",
+  "seed": 12,
+  "sessions": 5,
+  "events": 60,
+  "emit_csv": true
+}
