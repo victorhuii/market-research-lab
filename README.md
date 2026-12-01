@@ -6,7 +6,7 @@
 
 Market-making research and a deterministic exchange simulator, with a local dashboard for inspecting both.
 
-[Portfolio case study](docs/PORTFOLIO.md) · [Research findings](docs/demo/findings.md) · [Architecture](docs/ARCHITECTURE.md) · [Run checks](https://github.com/victorhuii/market-research-lab/actions)
+[Agensi research skill](agensi/README.md) · [Portfolio case study](docs/PORTFOLIO.md) · [Research findings](docs/demo/findings.md) · [Architecture](docs/ARCHITECTURE.md) · [Run checks](https://github.com/victorhuii/market-research-lab/actions)
 
 ![MarketLab: 12 synthetic sessions, 3 prediction models and 9 execution comparisons](docs/assets/portfolio-cover.png)
 
